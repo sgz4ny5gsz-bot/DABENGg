@@ -1,0 +1,193 @@
+getgenv().LunarisX = {
+    map = "halloween",
+    autoskip = false,
+    SellAllTower = false,
+    AtWave = 41,
+
+    setupfarm = function()
+        placeTower(Vector3.new(7.75418, 1.03687, -24.25305), "Electroshocker", 725)
+        upgradeTower(1, 300)
+        upgradeTower(1, 600)
+        upgradeTower(1, 2000)
+
+        placeTower(Vector3.new(-0.67019, 1.03687, -15.90981), "Rocketeer", 1500)
+        upgradeTower(2, 250)
+        upgradeTower(2, 1750)
+
+        placeTower(Vector3.new(-0.61207, 1.03687, -12.83725), "Rocketeer", 1500)
+        upgradeTower(3, 250)
+        upgradeTower(3, 1750)
+
+        placeTower(Vector3.new(-0.71965, 1.03687, -9.75270), "Rocketeer", 1500)
+        upgradeTower(4, 250)
+        upgradeTower(4, 1750)
+
+        placeTower(Vector3.new(-0.65521, 1.03687, -6.62865), "Rocketeer", 1500)
+        upgradeTower(5, 250)
+        upgradeTower(5, 1750)
+
+        placeTower(Vector3.new(2.23264, 1.03687, -8.15452), "Rocketeer", 1500)
+        upgradeTower(6, 250)
+        upgradeTower(6, 1750)
+
+        placeTower(Vector3.new(2.22419, 1.03687, -11.23436), "Rocketeer", 1500)
+        upgradeTower(7, 250)
+        upgradeTower(7, 1750)
+
+        placeTower(Vector3.new(2.39913, 1.03687, -14.38913), "Rocketeer", 1500)
+        upgradeTower(8, 250)
+        upgradeTower(8, 1750)
+
+        placeTower(Vector3.new(2.20887, 1.03687, -17.44070), "Rocketeer", 1500)
+        upgradeTower(9, 250)
+        upgradeTower(9, 1750)
+
+        upgradeTower(1, 5000)
+
+        placeTower(Vector3.new(-3.49797, 1.03687, -11.25871), "Commander", 850)
+        upgradeTower(10, 300)
+        upgradeTower(10, 2500)
+
+        placeTower(Vector3.new(-3.41905, 1.03687, -14.32773), "Commander", 850)
+        upgradeTower(11, 300)
+        upgradeTower(11, 2500)
+
+        placeTower(Vector3.new(-3.41586, 1.03687, -8.00747), "Commander", 850)
+        upgradeTower(12, 300)
+        upgradeTower(12, 2500)
+
+        placeTower(Vector3.new(-6.69524, 4.00740, -11.66319), "Ranger", 4500)
+        upgradeTower(13, 1500)
+        upgradeTower(13, 4500)
+
+        placeTower(Vector3.new(-4.99089, 4.00740, -8.99515), "Ranger", 4500)
+        upgradeTower(14, 1500)
+        upgradeTower(14, 4500)
+
+        placeTower(Vector3.new(-4.75861, 7.00740, -7.64855), "Ranger", 4500)
+        upgradeTower(15, 1500)
+        upgradeTower(15, 4500)
+
+        placeTower(Vector3.new(5.63877, 1.03687, -12.49786), "Electroshocker", 725)
+        upgradeTower(16, 300)
+        upgradeTower(16, 600)
+        upgradeTower(16, 2000)
+        upgradeTower(16, 5000)
+
+        placeTower(Vector3.new(2.07390, 1.03687, -4.95058), "Electroshocker", 725)
+        upgradeTower(17, 300)
+        upgradeTower(17, 600)
+        upgradeTower(17, 2000)
+        upgradeTower(17, 5000)
+
+        placeTower(Vector3.new(-4.82573, 7.00740, -4.58934), "Ranger", 4500)
+        upgradeTower(18, 1500)
+        upgradeTower(18, 4500)
+
+        placeTower(Vector3.new(-7.91268, 7.00740, -7.74334), "Ranger", 4500)
+        upgradeTower(19, 1500)
+        upgradeTower(19, 4500)
+
+        placeTower(Vector3.new(-8.00030, 7.00740, -4.70122), "Ranger", 4500)
+        upgradeTower(20, 1500)
+        upgradeTower(20, 4500)
+
+        placeTower(Vector3.new(-10.71475, 7.00740, -6.19627), "Ranger", 4500)
+        upgradeTower(21, 1500)
+        upgradeTower(21, 4500)
+
+        upgradeTower(10, 5500)
+        upgradeTower(11, 5500)
+        upgradeTower(12, 5500)
+
+        placeTower(Vector3.new(2.15463, 1.03687, -25.42523), "Commander", 850)
+
+        upgradeTower(1, 15000)
+
+        upgradeTower(13, 13500)
+        upgradeTower(13, 30000)
+
+        upgradeTower(14, 13500)
+        upgradeTower(14, 30000)
+
+        upgradeTower(15, 13500)
+        upgradeTower(15, 30000)
+
+        upgradeTower(18, 13500)
+        upgradeTower(18, 30000)
+
+        upgradeTower(19, 13500)
+        upgradeTower(19, 30000)
+
+        upgradeTower(2, 6500)
+        upgradeTower(2, 20000)
+
+        upgradeTower(3, 6500)
+        upgradeTower(3, 20000)
+
+        upgradeTower(4, 6500)
+        upgradeTower(4, 20000)
+
+        upgradeTower(5, 6500)
+        upgradeTower(5, 20000)
+
+        upgradeTower(20, 13500)
+        upgradeTower(20, 30000)
+
+        upgradeTower(21, 13500)
+        upgradeTower(21, 30000)
+
+        upgradeTower(10, 5500)
+        upgradeTower(10, 15000)
+
+        upgradeTower(11, 5500)
+        upgradeTower(11, 15000)
+
+        upgradeTower(12, 5500)
+        upgradeTower(12, 15000)
+
+        upgradeTower(22, 300)
+        upgradeTower(22, 2500)
+        upgradeTower(22, 5500)
+        upgradeTower(22, 15000)
+
+        upgradeTower(6, 6500)
+        upgradeTower(6, 20000)
+
+        upgradeTower(7, 6500)
+        upgradeTower(7, 20000)
+
+        upgradeTower(8, 6500)
+        upgradeTower(8, 20000)
+
+        upgradeTower(9, 6500)
+        upgradeTower(9, 20000)
+
+        upgradeTower(16, 15000)
+        upgradeTower(17, 15000)
+
+        placeTower(Vector3.new(-1.06437, 1.03687, -3.10217), "Pursuit", 5000)
+        upgradeTower(23, 1250)
+
+        placeTower(Vector3.new(-5.22454, 1.03687, -2.68031), "Pursuit", 5000)
+        upgradeTower(24, 1250)
+
+        placeTower(Vector3.new(-9.31335, 1.03687, -2.52221), "Pursuit", 5000)
+        upgradeTower(25, 1250)
+
+        upgradeTower(23, 7250)
+        upgradeTower(23, 15000)
+        upgradeTower(23, 30000)
+        upgradeTower(23, 52500)
+
+        upgradeTower(24, 7250)
+        upgradeTower(24, 15000)
+        upgradeTower(24, 30000)
+        upgradeTower(24, 52500)
+
+        upgradeTower(25, 7250)
+        upgradeTower(25, 15000)
+        upgradeTower(25, 30000)
+        upgradeTower(25, 52500)
+    end
+}
